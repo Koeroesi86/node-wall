@@ -23,7 +23,7 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "@fortawesome/fontawesome-free": "5.15.4",
+    "@fortawesome/fontawesome-free": "7.3.1",
     "cookie": "^0.7.0",
     "dotenv": "^16.0.0",
     "jsdom": "^31.0.1",
