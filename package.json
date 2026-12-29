@@ -29,7 +29,7 @@
     "jsdom": "^31.3.0",
     "knex": "^3.3.0",
     "match-all": "^1.2.9",
-    "nodemailer": "^10.6.1",
+    "nodemailer": "^11.3.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "redux": "4.0.5",
